@@ -1,0 +1,18 @@
+export const LOCAL_RETRIEVAL_SYNONYM_GROUPS = [
+  ['rag', '检索增强生成', '知识库', '上下文检索', '语义检索', '向量检索'],
+  ['embedding', '嵌入', '向量', '向量化', '文本向量'],
+  ['llm', '大模型', '模型', 'ai', '人工智能'],
+  ['nextjs', 'next.js', 'next', 'app router', 'route handler', '路由'],
+  ['react', 'client component', 'server component', '组件'],
+  ['typescript', 'ts', '类型'],
+  ['markdown', 'md', '文章', '博客', '文档'],
+  ['deploy', 'deployment', 'vercel', '部署', '上线', '发布'],
+  ['api', '接口', '后端', '服务端', 'serverless'],
+  ['security', '安全', '限流', '防刷', 'key', '密钥'],
+  ['stream', 'streaming', '流式', '流式输出'],
+  ['theme', '主题', '浅色', '深色', '暗色'],
+  ['search', '搜索', '筛选', '过滤', '分类', '标签'],
+  ['cost', '成本', '计费', '额度', '免费'],
+  ['project', '项目', '作品集', 'portfolio'],
+  ['architecture', '架构', '设计', '方案'],
+];

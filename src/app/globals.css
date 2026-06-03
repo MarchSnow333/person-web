@@ -1,0 +1,203 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+@import '../styles/variables.css';
+
+/* Global Reset & Base Styles */
+*, *::before, *::after {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  height: 100%;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  position: relative;
+  transition: background-color var(--transition-smooth), color var(--transition-smooth);
+}
+
+/* Stunning Ambient Aura Background Blobs */
+body::before, body::after {
+  content: '';
+  position: fixed;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.45;
+  filter: blur(80px);
+  animation: pulse-glow 8s infinite alternate ease-in-out;
+}
+
+body::before {
+  top: -100px;
+  right: -100px;
+  background: radial-gradient(circle, var(--accent-cyan-glow) 0%, transparent 70%);
+}
+
+body::after {
+  bottom: -150px;
+  left: -100px;
+  background: radial-gradient(circle, var(--accent-purple-glow) 0%, transparent 70%);
+  animation-delay: -4s;
+}
+
+/* Custom Scrollbar for Sleek Tech Aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bg-tertiary);
+  border-radius: var(--border-radius-sm);
+  border: 2px solid var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-tertiary);
+}
+
+/* Typography Rhythm */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--text-primary) 30%, var(--accent-cyan) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+h2 {
+  font-size: 2rem;
+  background: linear-gradient(135deg, var(--text-primary) 50%, var(--accent-purple) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+p {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+/* Utility Layouts */
+.container {
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  border-radius: var(--border-radius-md);
+  transition: border-color var(--transition-smooth), transform var(--transition-elastic), box-shadow var(--transition-smooth);
+}
+
+.glass-card:hover {
+  border-color: var(--border-active);
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px 0 rgba(6, 182, 212, 0.12);
+}
+
+/* Shiki or general markdown rendering style overrides */
+.prose {
+  color: var(--text-secondary);
+}
+
+.prose h1, .prose h2, .prose h3 {
+  margin-top: 1.8em;
+  margin-bottom: 0.6em;
+  -webkit-text-fill-color: initial;
+  background: none;
+  color: var(--text-primary);
+}
+
+.prose p {
+  margin-bottom: 1.2em;
+}
+
+.prose blockquote {
+  border-left: 4px solid var(--accent-cyan);
+  padding-left: 16px;
+  font-style: italic;
+  color: var(--text-primary);
+  background: var(--bg-secondary);
+  padding: 12px 16px;
+  border-radius: 0 var(--border-radius-sm) var(--border-radius-sm) 0;
+  margin: 1.5em 0;
+}
+
+.prose code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  background: var(--bg-tertiary);
+  padding: 3px 6px;
+  border-radius: 4px;
+  color: var(--accent-cyan);
+}
+
+.prose pre {
+  background: var(--bg-secondary) !important;
+  border: 1px solid var(--glass-border);
+  border-radius: var(--border-radius-md);
+  padding: 20px;
+  overflow-x: auto;
+  margin: 1.5em 0;
+}
+
+.prose pre code {
+  background: none;
+  padding: 0;
+  color: var(--text-primary);
+  font-size: 0.92em;
+}
+
+.prose ul, .prose ol {
+  margin-left: 24px;
+  margin-bottom: 1.2em;
+}
+
+.prose li {
+  margin-bottom: 0.5em;
+  line-height: 1.5;
+}
+
+/* Animations */
+.animate-fade-in {
+  animation: fade-in var(--transition-smooth) forwards;
+}
+
+.animate-slide-up {
+  animation: slide-up var(--transition-smooth) forwards;
+}
